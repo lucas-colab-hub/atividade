@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina simples</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>Bem vindo!</h1>
+    <p id=msg>clique no botão para trocar o tema.</p> <!-- Parágrafo com ID "msg", usado para exibir mensagens dinâmicas -->
+    <button onclick="mudartema()"> altenar tema</button> <!-- Botão que chama a função JavaScript "mudartema()" ao ser clicado -->
+    <script> 
+    // Declara uma variável booleana para controlar o estado do tema (claro/escuro)
+        let escuro = false;
+        // Função que alterna o tema da página
+        function mudartema() {
+            // Inverte o valor da variável "escuro"
+            escuro = !escuro;
+             // Altera a variável CSS "--bg" para definir a cor de fundo
+            document.body.style.setProperty('--bg', escuro ? '#222' : 'f4f4f4');
+            // Altera a variável CSS "--txt" para definir a cor do texto
+            document.body.style.setProperty('--txt', escuro ? '#ff' : '#222' ) ;
+            // Atualiza o conteúdo do parágrafo com ID "msg" para indicar o tema atual
+            document.getElementById('msg').textContent=
+            escuro ? 'modo escuro ativado' : 'Modo claro ativado'
+            
+        }
+    </script> 
+</body>
+</html>

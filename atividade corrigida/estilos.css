@@ -1,0 +1,24 @@
+body{
+    font-family: Arial,sans-serif;/* Define a fonte principal como Arial, com fallback para sans-serif */
+    background: var(--bg,#f4f4f4);/* Define a cor de fundo usando a variável CSS --bg, com valor padrão #f4f4f4 */
+    color: var(--txt,#222 );/* Define a cor do texto usando a variável --txt, com valor padrão #222 (cinza escuro) */
+    text-align: center;/* Centraliza o texto horizontalmente */
+    margin: 0%;/* Remove margens externas da página */
+    padding: 50px;/* Adiciona espaçamento interno de 50px ao redor do conteúdo */
+    transition: 0.3s; /* Aplica uma transição suave de 0.3 segundos para mudanças de estilo (como cor de fundo e texto) */
+}
+
+/* Estilização do botão */
+button{ 
+    padding: 10px 20px;/* Define espaçamento interno: 10px vertical e 20px horizontal */
+    border: none;/* Remove a borda padrão do botão */
+    background: #008cff;/* Define a cor de fundo do botão como azul */
+    color: white;/* Define a cor do texto do botão como branco */
+    cursor: pointer;/* Altera o cursor para uma mãozinha ao passar sobre o botão */
+    border-radius: 5px;/* Arredonda os cantos do botão com raio de 5px */
+    font-size: 1rem;/* Define o tamanho da fonte como 1 rem (tamanho relativo ao root) */
+}
+
+button:hover{ /* Estilização do botão ao passar o mouse */
+    background: #006edc;/* Altera a cor de fundo para um azul mais escuro quando o mouse estiver sobre o botão */
+}
